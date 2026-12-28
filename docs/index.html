@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ezequiel Steger · Engineering workspace</title>
+<style>
+*{box-sizing:border-box}body{--bg:#191c2b;--deep:#121523;--line:#343b54;--fg:#d5defa;--dim:#98a7ca;--blue:#82b1ff;--green:#a4db83;--pink:#c79fff;--gold:#ffca87;--cyan:#7fdde6;margin:0;color:var(--fg);background:radial-gradient(ellipse at 70% 0%,var(--line),transparent 70%),#080b13;font:15px/1.6 'JetBrains Mono','DejaVu Sans Mono',monospace;min-height:100vh;padding:3vh 4vw}
+button,input,select,a{font:inherit;color:inherit}button,select,input{background:none;border:0}button,select,a{cursor:pointer}button:hover,a:hover,button.active{background:var(--line);color:var(--gold)}button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--cyan);outline-offset:-2px}button{padding:8px 12px;text-align:left}a{color:var(--blue);text-decoration:none}header,footer,nav,.bar,.row,form{display:flex;align-items:center;gap:12px}.push{margin-left:auto}header{margin:0 auto 18px;max-width:1220px;flex-wrap:wrap;font-size:14px}header b{font-size:17px}strong,b{color:var(--green)}svg{vertical-align:middle}select{background:var(--bg);padding:7px;border-radius:6px;font-size:13px}main{max-width:1220px;margin:auto;background:var(--bg);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 24px 70px #0005}.bar{background:var(--deep);padding:9px 18px;color:var(--dim);font-size:13px}.dots{width:11px;height:11px;border-radius:50%;background:#fa8299;box-shadow:20px 0 #ffc77c,40px 0 #a4db83;margin-right:48px}.bar button{margin-left:auto;border:1px solid var(--line);border-radius:6px;padding:4px 11px}.layout{display:grid;grid-template-columns:234px minmax(0,1fr);min-height:440px}aside{background:var(--deep);border-right:1px solid var(--line);padding:20px 0}small{color:var(--dim);font-size:12px;letter-spacing:1.5px}aside small{display:block;padding:0 20px 15px}aside button,aside summary{width:100%;padding:7px 18px;font-size:14px;cursor:pointer}summary{color:var(--blue)}details button{padding-left:33px}aside button.active{box-shadow:inset 3px 0 var(--blue)}i{font-style:normal;color:var(--cyan);margin-right:10px}nav{background:var(--deep);gap:0;overflow:auto}nav span{display:flex;border-right:1px solid var(--line);color:var(--dim);white-space:nowrap;font-size:14px}nav span.active{background:var(--bg);box-shadow:inset 0 2px var(--blue);color:var(--gold)}nav button{padding:12px}section{min-width:0}article{padding:clamp(18px,3vw,44px);overflow-wrap:anywhere}h1{margin:4px 0 8px;font:700 clamp(28px,4vw,48px)/1.2 system-ui;letter-spacing:-1.6px}h2{font:600 24px system-ui}p{font:17px/1.55 system-ui;max-width:65ch;color:var(--dim)}.code{font-size:clamp(13px,1.35vw,18px);margin:24px 0;line-height:1.85;counter-reset:n}.code div{white-space:pre-wrap;padding-left:3ch;position:relative}.code div:before{position:absolute;left:0;counter-increment:n;content:counter(n);color:var(--dim);font-size:.8em}em{font-style:normal;color:var(--pink)}u{text-decoration:none;color:var(--gold)}.actions{display:flex;gap:10px;flex-wrap:wrap}.actions button,.actions a{border:1px solid var(--line);border-radius:7px;padding:8px 15px;font-size:14px}.actions button:first-child{background:var(--blue);color:var(--deep);font-weight:bold}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(245px,100%),1fr));gap:12px;margin-top:20px}.card{border:1px solid var(--line);padding:18px;background:var(--deep);border-radius:10px;white-space:normal}.card b{display:block;color:var(--cyan);margin-bottom:8px}.card p{margin:0;font-size:15px}.console{border-top:1px solid var(--line);padding:13px 22px;background:var(--deep);font-size:14px}.console .row{color:var(--dim);margin-bottom:6px}.console button{color:var(--blue);padding:3px 8px}pre{margin:0;max-height:165px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;color:var(--dim)}form{color:var(--green)}form input{flex:1;min-width:0;color:var(--fg);padding:5px}footer{background:var(--line);color:var(--dim);font-size:13px;padding-right:14px}footer b{background:var(--blue);color:var(--deep);padding:5px 16px}#menu,[hidden]{display:none!important}#palette{position:fixed;inset:0;background:#070913aa;z-index:5;padding:12vh 12px}#palette>div{background:var(--deep);border:1px solid var(--blue);max-width:520px;margin:auto;padding:14px;border-radius:12px;max-height:76vh;overflow:auto}#palette input,#results button{width:100%;padding:12px}#palette input{border-bottom:1px solid var(--line)}#plain{padding:6px 14px;border:1px solid var(--line);border-radius:6px}.simple .layout{display:block}.simple nav,.simple aside,.simple .bar,.simple .console,.simple footer{display:none}.simple article{border-bottom:1px solid var(--line)}.simple h1{font-size:29px}
+@media(max-width:780px){body{padding:10px}header{gap:8px;margin-bottom:10px}header b{font-size:14px}.layout{display:block;min-height:0}aside{display:none}aside.show{display:block}#menu{display:inline-block!important;margin:0}.bar{padding:10px;gap:6px}.wide,.dots{display:none}.console{padding:10px}article{padding:22px 15px}footer{gap:8px;font-size:12px}header a{font-size:12px}#plain{padding:5px 8px;font-size:12px}.code{font-size:13px}.actions button,.actions a{font-size:13px;padding:8px}form{gap:4px}select{max-width:130px}}
+</style>
+<header><b><svg width="27" height="26" viewBox="0 0 27 26"><path fill="var(--green)" d="M1 6 8 1v24l-7-5z"/><path fill="var(--blue)" d="M19 1l7 5v14l-7 5z"/><path fill="var(--cyan)" d="M8 1l11 16v8L8 9z"/></svg> ezeacademy</b><a class="push" href="https://github.com/ezeacademy">GitHub ↗</a><a href="https://www.linkedin.com/in/ezequiel-steger-a9a0b7195/">LinkedIn ↗</a><select id="theme" aria-label="Color theme"><option>Tokyo Night</option><option>Gruvbox</option><option>Dracula</option><option>Catppuccin</option></select><button id="plain">Simple view</button></header>
+<main>
+<div class="bar"><span class="dots"></span><button id="menu">☰ Files</button><span class="wide">ezequiel@archlinux &nbsp; ~/ezeacademy</span><button id="find">⌕ Find file &nbsp; Ctrl K</button></div>
+<div class="layout"><aside id="tree"></aside><section><nav id="tabs" aria-label="Open files"></nav><div id="content"></div></section></div>
+<div class="console"><div class="row"><small>TERMINAL</small><button data-run="help">help</button><button data-run="ls">ls</button><button data-run="whoami">whoami</button><button class="push" data-run="clear">clear</button></div><pre id="log" aria-live="polite">Type help for commands or select a file above.</pre><form id="shell"><span id="prompt">~ ❯</span><input id="cmd" aria-label="Portfolio command" placeholder="cat stack.yaml" autocomplete="off" spellcheck="false"><button>↵</button></form></div>
+<footer><b>NORMAL</b><strong>main</strong><span id="status" class="push"></span><span class="wide">UTF-8</span></footer></main>
+<div id="palette" hidden><div role="dialog" aria-label="Find file"><input id="query" placeholder="Search files…   Esc to close" aria-label="Find file"><div id="results"></div></div></div>
+<script>
+const $=id=>document.getElementById(id)
+const data={
+'about.py':['py','Ezequiel Steger','Software engineer in Argentina. I build Python APIs, work with background jobs and automate deployments.',`<div class="code"><div><em>class</em> <u>SoftwareEngineer</u>:</div><div>    focus = <strong>"Backend &amp; Cloud"</strong></div><div>    tools = [<strong>"Python"</strong>, <strong>"Django"</strong>, <strong>"Docker"</strong>]</div><div> </div><div>    <em>def</em> <i>workspace</i>(self):</div><div>        <em>return</em> <strong>"Arch Linux + Neovim"</strong>▏</div></div>`],
+'stack.yaml':['≡','Engineering stack','Tools I use across the application lifecycle.',[['Backend','Python · Django · DRF · Flask · FastAPI · Celery · RabbitMQ'],['Data & search','PostgreSQL · MySQL · SQLite · MongoDB · Redis · Elasticsearch'],['Infrastructure','AWS · GCP · Azure · Docker · Kubernetes · Terraform · Nginx'],['Delivery','GitHub Actions · Jenkins · GitLab · Bash'],['Frontend','TypeScript · JavaScript · React · Next.js · Vue · Tailwind'],['Workspace','Arch Linux · Ubuntu · Neovim · Vim · Git']]],
+'experience.md':['#','Experience','My work spans backend development, API design and cloud infrastructure.',[['Tokko','Software engineering · 1 year and 6 months'],['Current projects','An English speaking assistant and a management platform for a dance academy.']]],
+'projects/english.md':['#','English Reference','A quick reference for moments when I know what I want to say in Spanish but need help building the sentence in English.',[['Search by intent','Type “Elegí estudiar…” to find “I chose to study…” and complete the sentence with a reason.'],['Pronunciation','Listen to individual verb forms or a complete sentence with a local Piper voice.'],['Implementation','TypeScript · Next.js · Python · Piper TTS']]],
+'projects/cianci.md':['#','Cianci Platform','A management platform for a dance academy. It brings class schedules, enrollment and monthly payments into one place.',[['Administration','Manage teachers and disciplines, review transfers and follow outstanding balances.'],['Student accounts','Students and families can check their schedules and payment history.'],['Implementation','Django REST Framework · PostgreSQL · Next.js · Docker']]],
+'architecture.md':['◇','System design','Two design choices from my projects.',[['English Reference · local audio','The browser requests speech from a Python service. A disk cache lets the player reuse audio for repeated phrases.'],['Cianci · modular monolith','Django handles business rules and persistence. A separate Next.js frontend consumes the API.']]],
+'.dotfiles':['$','Daily environment','My Linux workspace.', '<div class="code"><div>OS=<strong>"Arch Linux"</strong></div><div>EDITOR=<strong>nvim</strong></div><div>SHELL=<strong>/bin/bash</strong></div><div>THEME=<strong>tokyonight</strong></div></div>'],
+'contact.json':['{}','Get in touch','For backend engineering opportunities or questions about my work, reach me on LinkedIn.', '<div class="actions"><a href="https://www.linkedin.com/in/ezequiel-steger-a9a0b7195/">LinkedIn ↗</a><a href="https://github.com/ezeacademy?tab=repositories">Repositories ↗</a></div>']
+}
+const files=Object.keys(data), home=files[0]
+let active=home,opened=files.slice(0,2),simple=false,dir='',selected=0
+const fileButton=f=>`<button data-file="${f}" class="${f===active?'active':''}"><i>${data[f][0]}</i>${f.split('/').pop()}</button>`
+function article(f){
+ let [icon,title,intro,extra]=data[f]
+ return `<article><small>${f===home?'BACKEND ENGINEER':f}</small><h1>${title}</h1><p>${intro}</p>${typeof extra==='string'?extra:'<div class="grid">'+extra.map(([k,v])=>'<div class="card"><b>'+k+'</b><p>'+v+'</p></div>').join('')+'</div>'}${simple?'': '<div class="actions" style="margin-top:20px">'+[['projects/english.md','English Reference'],['projects/cianci.md','Cianci Platform'],['contact.json','Contact →']].filter(([id])=>id!==f).map(([id,name])=>'<button data-file="'+id+'">'+name+'</button>').join('')+'</div>'}</article>`
+}
+function draw(){
+ const expanded=$('tree').querySelector('details')
+ $('tree').innerHTML='<small>EXPLORER</small>'+files.slice(0,3).map(fileButton).join('')+'<details '+(!expanded||expanded.open||active.includes('/')?'open':'')+'><summary>projects/</summary>'+files.slice(3,5).map(fileButton).join('')+'</details>'+files.slice(5).map(fileButton).join('')
+ $('tabs').innerHTML=opened.map(f=>`<span class="${f===active?'active':''}"><button data-file="${f}">${f.split('/').pop()}</button><button data-close="${f}" aria-label="Close ${f}">×</button></span>`).join('')
+ $('content').innerHTML=simple?files.map(article).join(''):active?article(active):'<article><h2>Open a file</h2>'+files.map(fileButton).join('')+'</article>'
+ $('status').textContent=active||'No file'
+ const tab=$('tabs').querySelector('.active')
+ if(tab)$('tabs').scrollLeft=Math.max(0,tab.offsetLeft-$('tabs').offsetLeft-70)
+}
+function openFile(f){
+ if(!files.includes(f))return
+ simple=false;document.body.classList.remove('simple');$('plain').textContent='Simple view'
+ active=f;if(!opened.includes(f))opened.push(f)
+ $('tree').classList.remove('show');$('palette').hidden=true;draw()
+}
+function closeFile(f){opened=opened.filter(t=>t!==f);if(active===f)active=opened.at(-1)||'';draw()}
+$('plain').onclick=()=>{simple=!simple;document.body.classList.toggle('simple',simple);$('plain').textContent=simple?'Editor view':'Simple view';draw()}
+$('menu').onclick=()=>$('tree').classList.toggle('show')
+document.onclick=e=>{
+ let b=e.target.closest('button')
+ if(b){let {file,close,run}=b.dataset;if(file)openFile(file);if(close)closeFile(close);if(run)execute(run)}
+ if(e.target===$('palette'))$('palette').hidden=true
+}
+function execute(s){
+ const [op,arg='']=s.trim().split(/\s+/),path=arg.startsWith('~/')?arg.slice(2):dir+arg.replace(/^\.\//,'')
+ let answer=''
+ if(op==='clear'){$('log').textContent='';return}
+ if(op==='help'||op===':help')answer='ls · cd projects · cd .. · cat <file> · whoami · pwd · clear · :q\nj/k browse files · h/l switch tabs · Ctrl+K find file'
+ else if(op==='ls')answer=dir? 'english.md  cianci.md':files.filter(f=>!f.includes('/')).join('  ')+'  projects/'
+ else if(op==='pwd')answer='~/'+dir
+ else if(op==='whoami')answer='Ezequiel Steger · Python backend engineer · Argentina'
+ else if(op==='cd'){if(['','..','~','/'].includes(arg))dir='';else if(path.replace(/\/$/,'')==='projects')dir='projects/';else answer='Unknown directory. Try ls.'}
+ else if(op==='cat'||op==='open'){if(files.includes(path)){openFile(path);answer=data[path][2]}else answer='File not found. Try ls.'}
+ else if(op===':q')closeFile(active)
+ else answer='Unknown command. Try help.'
+ $('prompt').textContent='~/'+dir+' ❯'
+ $('log').textContent+=('\n❯ '+s+(answer?'\n'+answer:''));$('log').scrollTop=$('log').scrollHeight
+}
+$('shell').onsubmit=e=>{e.preventDefault();execute($('cmd').value);$('cmd').value=''}
+function filter(){
+ const q=$('query').value.toLowerCase()
+ $('results').innerHTML=files.filter(f=>(f+' '+data[f][1]).toLowerCase().includes(q)).map(fileButton).join('')||'No matching files'
+}
+$('query').oninput=filter
+$('find').onclick=()=>{$('palette').hidden=false;$('query').value='';filter();$('query').focus()}
+document.onkeydown=e=>{
+ if(e.key==='Escape'){$('palette').hidden=true;$('tree').classList.remove('show');document.activeElement.blur();return}
+ if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();$('find').click();return}
+ if(!$('palette').hidden){if(e.key==='Enter'&&e.target===$('query'))$('results').querySelector('button')?.click();return}
+ if(simple||e.target.matches('input,select')||e.ctrlKey||e.metaKey||e.altKey)return
+ if(['j','k','h','l'].includes(e.key)){let list=['j','k'].includes(e.key)?files:opened;openFile(list[(list.indexOf(active)+(['j','l'].includes(e.key)?1:-1)+list.length)%list.length])}
+ if(e.key===':'){e.preventDefault();$('cmd').value=':';$('cmd').focus()}
+}
+const palettes=[[],['282828','1d2021','504945','fbf1c7','d5c4a1','83a598','b8bb26','d3869b','fabd2f','8ec07c'],['282a36','191a23','44475a','f8f8f2','bdc2dd','bd93f9','50fa7b','ff79c6','ffb86c','8be9fd'],['1e1e2e','11111b','45475a','cdd6f4','bac2de','89b4fa','a6e3a1','cba6f7','fab387','94e2d5']]
+$('theme').onchange=()=>{let colors=palettes[$('theme').selectedIndex];'bg deep line fg dim blue green pink gold cyan'.split(' ').forEach((k,i)=>document.body.style.setProperty('--'+k,colors[i]?'#'+colors[i]:''))}
+draw()
+</script></html>

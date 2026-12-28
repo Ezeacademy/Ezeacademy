@@ -1,22 +1,54 @@
-![Ezequiel Steger · Software Engineer in Argentina · Python, Django, Linux and Neovim](assets/nvim-profile.png)
+# Ezequiel Steger
 
-I build **Python backends** in Argentina. I work on APIs, background jobs and cloud deployments, and I use Bash to automate the repetitive parts.
+**Software Engineer · Python · Backend & Cloud**  
+Argentina · [LinkedIn](https://www.linkedin.com/in/ezequiel-steger-a9a0b7195/) · [Repositories](https://github.com/ezeacademy?tab=repositories)
 
-[LinkedIn](https://www.linkedin.com/in/ezequiel-steger-a9a0b7195/) · [GitHub repositories](https://github.com/ezeacademy?tab=repositories)
+I build APIs in Python, move slow work into background jobs and use Bash to automate deployments.
 
-![Engineering stack · Backend, data, infrastructure and Linux tools](assets/engineering-stack.png)
+<!-- workspace -->
+
+## `~/ezeacademy`
+
+<details open>
+<summary><strong>about.py</strong> · Profile</summary>
+
+```python
+class SoftwareEngineer:
+    name = "Ezequiel Steger"
+    focus = ["Backend", "Architecture", "Cloud"]
+    workspace = "Arch Linux + Neovim"
+```
+
+</details>
 
 <details>
-<summary><strong>View full stack</strong></summary>
+<summary><strong>stack.yaml</strong> · Engineering tools</summary>
 
-- **Languages** · Python, Bash, JavaScript, TypeScript
-- **Backend & APIs** · Django, Flask, FastAPI, GraphQL, Postman
-- **Storage** · PostgreSQL, MySQL, MongoDB, SQLite
-- **Messaging, caching & search** · RabbitMQ, Redis, Elasticsearch
-- **Infrastructure** · AWS, GCP, Azure, Nginx, Cloudflare, Firebase
-- **Delivery** · Docker, Kubernetes, GitHub Actions, Jenkins
-- **Frontend** · React, Next.js, Vue
-- **Environment** · Arch Linux, Ubuntu, Vim, Neovim
-- **Tools** · Git, GitHub, GitLab, Notion, Android Studio
+```yaml
+backend: [Python, Django, DRF, FastAPI, Flask, Celery, RabbitMQ]
+data: [PostgreSQL, MySQL, MongoDB, SQLite, Redis, Elasticsearch]
+cloud: [AWS, GCP, Azure, Terraform, Docker, Kubernetes, Nginx]
+delivery: [GitHub Actions, Jenkins, GitLab]
+frontend: [TypeScript, React, Next.js, Vue, Tailwind]
+workspace: [Arch Linux, Ubuntu, Vim, Neovim, Git, Bash]
+```
+
+</details>
+
+<details>
+<summary><strong>projects/english.md</strong> · English Reference</summary>
+
+A speaking assistant for Spanish speakers. Search for a thought in Spanish, build a sentence in English and hear it spoken with a local Piper voice.
+
+**Stack** · Next.js, TypeScript, Python, Piper TTS
+
+</details>
+
+<details>
+<summary><strong>projects/cianci.md</strong> · Cianci Platform</summary>
+
+A dance academy platform that brings classes, enrollment, monthly fees and transfer reviews into one place.
+
+**Stack** · Django REST Framework, PostgreSQL, Next.js, Docker
 
 </details>
