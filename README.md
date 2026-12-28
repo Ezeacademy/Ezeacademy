@@ -1,6 +1,12 @@
-![Ezequiel Steger — Software Engineer · Argentina · Arch Linux and Neovim](assets/nvim-profile.png)
+[![Ezequiel Steger — Interactive Portfolio](assets/nvim-profile.png)](https://ezeacademy.github.io/Ezeacademy/)
 
-**Ezequiel Steger** · Backend Engineer · Buenos Aires, Argentina  
+<p align="center">
+  <a href="https://ezeacademy.github.io/Ezeacademy/">
+    <strong>⚡ Launch interactive workspace</strong>
+  </a>
+</p>
+
+
 [LinkedIn ↗](https://www.linkedin.com/in/ezequiel-steger-a9a0b7195/) · [Repositories ↗](https://github.com/ezeacademy?tab=repositories)
 
 <!-- workspace -->
