@@ -1,33 +1,21 @@
-# Ezequiel Steger
+![Ezequiel Steger — Software Engineer · Argentina · Arch Linux and Neovim](assets/nvim-profile.png)
 
-**Software Engineer · Python · Backend & Cloud**  
-Argentina · [LinkedIn](https://www.linkedin.com/in/ezequiel-steger-a9a0b7195/) · [Repositories](https://github.com/ezeacademy?tab=repositories)
-
-I build APIs in Python, move slow work into background jobs and use Bash to automate deployments.
+**Ezequiel Steger** · Backend Engineer · Buenos Aires, Argentina  
+[LinkedIn ↗](https://www.linkedin.com/in/ezequiel-steger-a9a0b7195/) · [Repositories ↗](https://github.com/ezeacademy?tab=repositories)
 
 <!-- workspace -->
 
-## `~/ezeacademy`
+I build APIs with Python and Django, run background jobs with Celery and automate deployments with Bash.
 
-<details open>
-<summary><strong>about.py</strong> · Profile</summary>
-
-```python
-class SoftwareEngineer:
-    name = "Ezequiel Steger"
-    focus = ["Backend", "Architecture", "Cloud"]
-    workspace = "Arch Linux + Neovim"
-```
-
-</details>
+![Engineering stack — Backend, data and search, infrastructure and workspace](assets/engineering-stack.png)
 
 <details>
-<summary><strong>stack.yaml</strong> · Engineering tools</summary>
+<summary><strong>stack.yaml</strong> · View all technologies</summary>
 
 ```yaml
 backend: [Python, Django, DRF, FastAPI, Flask, Celery, RabbitMQ]
 data: [PostgreSQL, MySQL, MongoDB, SQLite, Redis, Elasticsearch]
-cloud: [AWS, GCP, Azure, Terraform, Docker, Kubernetes, Nginx]
+cloud: [AWS, GCP, Azure, Docker, Kubernetes, Terraform, Nginx]
 delivery: [GitHub Actions, Jenkins, GitLab]
 frontend: [TypeScript, React, Next.js, Vue, Tailwind]
 workspace: [Arch Linux, Ubuntu, Vim, Neovim, Git, Bash]
@@ -35,19 +23,23 @@ workspace: [Arch Linux, Ubuntu, Vim, Neovim, Git, Bash]
 
 </details>
 
-<details>
-<summary><strong>projects/english.md</strong> · English Reference</summary>
+### `❯ ls ~/projects`
 
-A speaking assistant for Spanish speakers. Search for a thought in Spanish, build a sentence in English and hear it spoken with a local Piper voice.
+<details>
+<summary><strong>English Reference</strong> · Speaking assistant for Spanish speakers</summary>
+
+Search for a thought in Spanish, build a sentence in English and listen to it with a local Piper voice.
+
+**Example** · “Elegí estudiar…” → “I chose to study…”
 
 **Stack** · Next.js, TypeScript, Python, Piper TTS
 
 </details>
 
 <details>
-<summary><strong>projects/cianci.md</strong> · Cianci Platform</summary>
+<summary><strong>Cianci Platform</strong> · Dance academy management</summary>
 
-A dance academy platform that brings classes, enrollment, monthly fees and transfer reviews into one place.
+Teachers and administrators can organize classes, track enrollment and review monthly payments. Families can check schedules and payment history.
 
 **Stack** · Django REST Framework, PostgreSQL, Next.js, Docker
 
