@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="390" viewBox="0 0 900 390" role="img" aria-label="Neovim workspace showing Ezequiel Steger's engineering profile">
+<rect width="900" height="390" rx="12" fill="#1a1b26"/><g font-family="monospace">
+<path d="M12 0H888Q900 0 900 12V34H0V12Q0 0 12 0" fill="#16161e"/>
+<circle cx="20" cy="17" r="5" fill="#f7768e"/><circle cx="37" cy="17" r="5" fill="#e0af68"/><circle cx="54" cy="17" r="5" fill="#9ece6a"/><text x="450" y="22" text-anchor="middle" font-size="13" fill="#9aa5ce">ezequiel@archlinux: ~/ezeacademy — nvim</text>
+<rect x="0" y="34" width="190" height="328" fill="#16161e"/><text x="17" y="58" fill="#565f89" font-size="12">EXPLORER</text><g font-size="14" fill="#7aa2f7"><text x="17" y="88">▾ ezeacademy/</text><text x="34" y="115">README.md</text><rect x="0" y="124" width="190" height="28" fill="#292e42"/><text x="34" y="143" fill="#e0af68">about.py</text><text x="34" y="171" fill="#bb9af7">stack.yaml</text><text x="34" y="199" fill="#7dcfff">Dockerfile</text><text x="34" y="227">infra/</text><text x="34" y="255">projects/</text><text x="34" y="283" fill="#9ece6a">.dotfiles</text></g>
+<rect x="190" y="34" width="710" height="30" fill="#24283b"/><text x="209" y="54" font-size="13" fill="#e0af68">about.py</text><text x="875" y="54" text-anchor="end" fill="#565f89" font-size="14">×</text>
+<g font-size="17" xml:space="preserve"><g fill="#565f89" font-size="13" text-anchor="end"><text x="220" y="91">1</text><text x="220" y="116">2</text><text x="220" y="141">3</text><text x="220" y="166">4</text><text x="220" y="191">5</text><text x="220" y="216">6</text><text x="220" y="241">7</text><text x="220" y="266">8</text><text x="220" y="291">9</text><text x="220" y="316">10</text></g>
+<text x="240" y="91"><tspan fill="#bb9af7">class </tspan><tspan fill="#e0af68">SoftwareEngineer</tspan><tspan fill="#c0caf5">:</tspan></text>
+<text x="240" y="116" fill="#565f89">    # Backend · Architecture · Cloud</text>
+<text x="240" y="141" fill="#c0caf5">    name = <tspan fill="#9ece6a">"Ezequiel Steger"</tspan></text>
+<text x="240" y="166" fill="#c0caf5">    location = <tspan fill="#9ece6a">"Argentina"</tspan></text>
+<text x="240" y="191" fill="#c0caf5">    focus = <tspan fill="#9ece6a">"Backend Engineering"</tspan></text>
+<text x="240" y="216" fill="#c0caf5">    os = <tspan fill="#9ece6a">"Arch Linux"</tspan></text>
+<text x="240" y="241" fill="#c0caf5">    editor = <tspan fill="#9ece6a">"Neovim"</tspan></text>
+<text x="240" y="291"><tspan fill="#bb9af7">    def </tspan><tspan fill="#7aa2f7">build</tspan><tspan fill="#c0caf5">(self):</tspan></text>
+<text x="240" y="316"><tspan fill="#bb9af7">        return </tspan><tspan fill="#9ece6a">"Reliable systems"</tspan></text></g>
+<rect x="0" y="362" width="900" height="28" rx="5" fill="#24283b"/><rect x="0" y="362" width="90" height="28" rx="5" fill="#7aa2f7"/><text x="45" y="381" text-anchor="middle" font-size="13" font-weight="bold" fill="#16161e">NORMAL</text><text x="105" y="381" fill="#9ece6a" font-size="13">main</text><text x="880" y="381" text-anchor="end" fill="#a9b1d6" font-size="13">UTF-8  |  Python  |  100%</text></g></svg>

@@ -1,55 +1,16 @@
-<h1 align="center">Hi 👋, I'm Ezequiel Steger</h1>
-<h3 align="center">A passionate Software Engineer from Argentina</h3>
 
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=ezeacademy&label=Profile%20views&color=0e75b6&style=flat" alt="ezeacademy" />
-</p>
+<div align="center"> <img src="./assets/workspace.svg" width="900" alt="Ezequiel Steger — Neovim engineering workspace" /> <h1>Ezequiel Steger</h1> <p><strong>Software Engineer · Backend · Architecture · Cloud</strong></p> <p>Building reliable, scalable and maintainable software.</p> <a href="https://www.linkedin.com/in/ezequiel-steger-a9a0b7195/"><img src="https://img.shields.io/badge/LinkedIn-Connect-7aa2f7?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a> <a href="https://github.com/ezeacademy"><img src="https://img.shields.io/badge/GitHub-ezeacademy-24283b?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a> </div>
+❯ cat about.md
 
-<img align="right" src="https://github.com/rajput2107/rajput2107/blob/master/Assets/Developer.gif"/>
-
-<h3 align="left">Languages</h3>
-
-[![My Skills](https://skillicons.dev/icons?i=py,bash,js,ts&perline=15)](https://skillicons.dev)
-
-<h3 align="left">Back-end</h3>
-
-[![My Skills](https://skillicons.dev/icons?i=django,flask,fastapi,postman,rabbitmq,elasticsearch,redis&perline=15)](https://skillicons.dev) 
+I'm a Software Engineer from Argentina focused on backend development, software architecture and cloud infrastructure. I enjoy designing reliable APIs, simplifying complex problems and automating development workflows.
+❯ ls ~/engineering/stack
+<table> <tr> <td width="50%" valign="top"> <h3>01 / Languages</h3> <img src="https://skillicons.dev/icons?i=py,bash,js,ts&amp;theme=dark" alt="Python, Bash, JavaScript, TypeScript" /> </td> <td width="50%" valign="top"> <h3>02 / Backend Engineering</h3> <img src="https://skillicons.dev/icons?i=django,flask,fastapi,graphql,postman&amp;theme=dark" alt="Django, Flask, FastAPI, GraphQL, Postman" /> </td> </tr> <tr> <td valign="top"> <h3>03 / Data &amp; Storage</h3> <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite&amp;theme=dark" alt="PostgreSQL, MySQL, MongoDB, SQLite" /> </td> <td valign="top"> <h3>04 / Messaging, Cache &amp; Search</h3> <img src="https://skillicons.dev/icons?i=rabbitmq,redis,elasticsearch&amp;theme=dark" alt="RabbitMQ, Redis, Elasticsearch" /> </td> </tr> <tr> <td valign="top"> <h3>05 / DevOps &amp; CI/CD</h3> <img src="https://skillicons.dev/icons?i=docker,kubernetes,githubactions,jenkins&amp;theme=dark" alt="Docker, Kubernetes, GitHub Actions, Jenkins" /> </td> <td valign="top"> <h3>06 / Cloud &amp; Infrastructure</h3> <img src="https://skillicons.dev/icons?i=aws,gcp,azure,nginx,cloudflare,firebase&amp;perline=6&amp;theme=dark" alt="AWS, GCP, Azure, Nginx, Cloudflare, Firebase" /> </td> </tr> <tr> <td valign="top"> <h3>07 / Frontend</h3> <img src="https://skillicons.dev/icons?i=nextjs,react,vue&amp;theme=dark" alt="Next.js, React, Vue" /> </td> <td valign="top"> <h3>08 / Developer Toolbox</h3> <img src="https://skillicons.dev/icons?i=git,github,gitlab,notion,androidstudio&amp;theme=dark" alt="Git, GitHub, GitLab, Notion, Android Studio" /> </td> </tr> </table>
+❯ cat engineering-principles.txt
+[01] Simplicity over unnecessary complexity
+[02] Reliability and security by design
+[03] Clean, modular and maintainable code
+[04] Automation and continuous improvement
+❯ neofetch
+<div align="center"> <img src="./assets/terminal.svg" width="900" alt="Arch Linux, Bash, Neovim and engineering philosophy" /> <br/><br/> <img src="https://skillicons.dev/icons?i=arch,ubuntu,vim,neovim&amp;theme=dark" alt="Arch Linux, Ubuntu, Vim, Neovim" /> </div><div align="center"> <sub>Built with curiosity, coffee &amp; Linux. <code>~ ❯</code></sub> </div>
 
 
-<h3 align="left">DB</h3>
-
-[![My Skills](https://skillicons.dev/icons?i=postgres,mongodb,mysql,sqlite,&perline=15)](https://skillicons.dev)
-<h3 align="left">DevOps</h3>
-
-[![My Skills](https://skillicons.dev/icons?i=jenkins,docker,kubernetes,githubactions&perline=15)](https://skillicons.dev)
-
-
-<h3 align="left">Services</h3>
-
-[![My Skills](https://skillicons.dev/icons?i=aws,gcp,azure,nginx,cloudflare,firebase,graphql&perline=15)](https://skillicons.dev)
-
-
-<h3 align="left">Front-End</h3>
-
-[![My Skills](https://skillicons.dev/icons?i=nextjs,react,vue&perline=15)](https://skillicons.dev)
-
-<h3 align="left">OS</h3>
-
-[![My Skills](https://skillicons.dev/icons?i=arch,ubuntu&perline=15)](https://skillicons.dev)
-
-
-
-<h3 align="left">IDEs</h3>
-
-[![My Skills](https://skillicons.dev/icons?i=vim,neovim&perline=15)](https://skillicons.dev)
-
-<h3 align="left">Tools</h3>
-
-[![My Skills](https://skillicons.dev/icons?i=git,gitlab,github,notion,androidstudio&perline=15)](https://skillicons.dev)
-
-## Connect with me:
-<p align="left">
-  <a href="https://www.linkedin.com/in/ezequiel-steger-a9a0b7195/" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="ezequiel steger" height="30" width="40" />
-  </a>
-</p>
